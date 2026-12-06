@@ -1,0 +1,29 @@
+/**
+ * Use this file to import partials.
+ * Do not include SCSS code in this file.
+ */
+
+/**
+ * Import dependencies
+ */
+@import "dependencies";
+
+/**
+ * Base and shared components
+ */
+@import "base/base";
+@import "components/header";
+@import "components/footer";
+
+/**
+ * Import layouts
+ * It's a best practice to use a different partial for each page
+ */
+@import "layouts/portada";
+@import "layouts/ponentes";
+@import "layouts/noticia";
+@import "layouts/contacto";
+
+/**
+ * Do NOT include anything else in this file!
+ */

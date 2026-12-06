@@ -1,0 +1,23 @@
+// Estilos base de elementos HTML
+@layer base {
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  main {
+    flex: 1 0 auto;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  :focus-visible {
+    outline: 3px solid rgba($secondary, 0.45);
+    outline-offset: 2px;
+  }
+}

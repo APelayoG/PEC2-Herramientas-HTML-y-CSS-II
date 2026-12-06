@@ -1,0 +1,14 @@
+// Pie de página
+@layer components {
+  .c-site-footer {
+    padding-block: rem(40px);
+    color: rgba($white, 0.85);
+    text-align: center;
+    background-color: $ink;
+
+    &__legal {
+      margin: 0;
+      font-size: rem(14px);
+    }
+  }
+}

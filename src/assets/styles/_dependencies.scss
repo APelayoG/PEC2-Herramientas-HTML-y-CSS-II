@@ -1,0 +1,25 @@
+/**
+ * Import any npm dependencies in this file
+ */
+
+// Orden de capas: Bootstrap primero para que los estilos propios tengan prioridad
+@layer bootstrap, base, components, pages;
+
+// Variables
+@import "variables";
+
+// Funciones, variables y mixins de Bootstrap (no generan CSS)
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/variables-dark";
+@import "bootstrap/scss/maps";
+@import "bootstrap/scss/mixins";
+@import "bootstrap/scss/utilities";
+
+// Funciones y mixins propios
+@import "functions";
+
+// Bootstrap
+@layer bootstrap {
+  @import "bootstrap/scss/bootstrap";
+}

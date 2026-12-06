@@ -1,0 +1,25 @@
+// Funciones y mixins
+@use "sass:math";
+@use "sass:color";
+
+// Convierte píxeles a rem (base 16px): rem(24px) => 1.5rem
+@function rem($px, $base: 16px) {
+  @return math.div($px, $base) * 1rem;
+}
+
+@function paper-tint($color, $weight: 12%) {
+  @return color.mix($color, $paper, $weight);
+}
+
+@function light-tint($color, $weight: 55%) {
+  @return color.mix($color, $white, $weight);
+}
+
+@mixin eyebrow {
+  margin-bottom: rem(12px);
+  font-family: $font-family-sans-serif;
+  font-size: rem(14px);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}

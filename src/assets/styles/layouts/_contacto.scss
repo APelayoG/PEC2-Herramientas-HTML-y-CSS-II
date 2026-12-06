@@ -1,0 +1,139 @@
+// Contacto
+.c-contact {
+  // Color de acento en oklch, con display-p3 si la pantalla lo admite
+  --c-accent: oklch(0.52 0.15 37deg);
+  --c-accent-hover: oklch(0.45 0.13 37deg);
+
+  min-height: 85dvh;
+  padding-block: clamp(2.5rem, 8dvh, 5.5rem);
+
+  @supports (color: color(display-p3 0 0 0)) {
+    --c-accent: color(display-p3 0.7 0.3 0.2);
+    --c-accent-hover: color(display-p3 0.6 0.26 0.18);
+  }
+
+  &__intro {
+    margin-bottom: rem(40px);
+  }
+
+  &__eyebrow {
+    @include eyebrow;
+
+    color: $ink;
+  }
+
+  &__title {
+    margin: 0;
+    font-size: clamp(2rem, 5vw, 3.25rem);
+    font-weight: 400;
+    line-height: 1.15;
+  }
+
+  &__layout {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+    gap: rem(24px);
+    align-items: start;
+  }
+}
+
+// Tarjeta de información
+.c-contact-info {
+  container: contact-info / inline-size;
+  color: rgba($white, 0.9);
+  background-color: $ink;
+  box-shadow: 0 1rem 2rem rgba($ink, 0.18);
+
+  &__body {
+    padding: clamp(1.5rem, 9cqw, 2.75rem);
+  }
+
+  &__list {
+    margin: 0;
+  }
+
+  &__term {
+    font-family: $font-family-serif;
+    font-size: rem(18px);
+    font-weight: 400;
+    color: $white;
+    text-transform: uppercase;
+  }
+
+  &__detail {
+    margin-bottom: rem(24px);
+  }
+
+  &__link {
+    color: inherit;
+  }
+
+  &__divider {
+    margin-block: rem(8px) rem(28px);
+    border-color: rgba($white, 0.3);
+  }
+
+  &__heading {
+    margin-bottom: rem(16px);
+    font-size: rem(18px);
+    font-weight: 400;
+    color: $white;
+    text-transform: uppercase;
+  }
+}
+
+// Galería de ediciones anteriores (GLightbox)
+.c-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3cqw;
+
+  &__item {
+    display: block;
+    overflow: hidden;
+    border-radius: $border-radius;
+  }
+
+  &__image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+
+  &__item:is(:hover, :focus-visible) &__image {
+    transform: scale(1.06);
+  }
+}
+
+// Galería a una columna en tarjetas estrechas
+@container contact-info (max-width: 18rem) {
+  .c-gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
+// Tarjeta del formulario
+.c-contact-form {
+  box-shadow: 0 1rem 2rem rgba($ink, 0.08);
+
+  &__body {
+    padding: clamp(1.5rem, 5vw, 2.75rem);
+  }
+
+  &__field {
+    margin-bottom: rem(16px);
+  }
+
+  &__submit {
+    --bs-btn-bg: var(--c-accent);
+    --bs-btn-border-color: var(--c-accent);
+    --bs-btn-hover-bg: var(--c-accent-hover);
+    --bs-btn-hover-border-color: var(--c-accent-hover);
+    --bs-btn-active-bg: var(--c-accent-hover);
+
+    width: 100%;
+    margin-top: rem(8px);
+  }
+}

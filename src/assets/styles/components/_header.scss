@@ -1,0 +1,29 @@
+// Cabecera
+@layer components {
+  .c-site-header {
+    background-color: $paper;
+    border-bottom: 1px solid rgba($ink, 0.12);
+
+    &__brand {
+      font-family: $font-family-serif;
+      font-weight: 400;
+      color: $ink;
+      letter-spacing: -0.01em;
+    }
+
+    &__link {
+      position: relative;
+
+      // Enlace de la página actual
+      &[aria-current="page"]::after {
+        position: absolute;
+        right: var(--bs-navbar-nav-link-padding-x);
+        bottom: 0.15rem;
+        left: var(--bs-navbar-nav-link-padding-x);
+        height: 2px;
+        content: "";
+        background-color: currentcolor;
+      }
+    }
+  }
+}

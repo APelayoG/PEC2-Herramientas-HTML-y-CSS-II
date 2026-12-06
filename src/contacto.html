@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto e inscripciones · Jornadas y Concurso Literario</title>
+  <link rel="stylesheet" href="assets/styles/main.scss">
+</head>
+<body>
+  <include src="./views/header.html"></include>
+
+  <main class="c-contact">
+    <div class="container">
+      <header class="c-contact__intro">
+        <p class="c-contact__eyebrow">Contacto e inscripciones</p>
+        <h1 class="c-contact__title">¿Hablamos? Participa en Jornadas y Concurso Literario</h1>
+      </header>
+
+      <div class="c-contact__layout">
+        <aside class="card c-contact-info" aria-label="Datos de contacto">
+          <div class="card-body c-contact-info__body">
+            <dl class="c-contact-info__list">
+              <dt class="c-contact-info__term"><i class="fa-solid fa-location-dot me-2" aria-hidden="true"></i>Dirección:</dt>
+              <dd class="c-contact-info__detail">Centro Cultural Central, Barcelona</dd>
+              <dt class="c-contact-info__term"><i class="fa-solid fa-envelope me-2" aria-hidden="true"></i>Correo electrónico:</dt>
+              <dd class="c-contact-info__detail"><a class="c-contact-info__link" href="mailto:hola@letras2026.es">hola@letras2026.es</a></dd>
+              <dt class="c-contact-info__term"><i class="fa-solid fa-clock me-2" aria-hidden="true"></i>Horario:</dt>
+              <dd class="c-contact-info__detail">Lunes a viernes: 10:00 – 18:00</dd>
+            </dl>
+
+            <hr class="c-contact-info__divider">
+
+            <h2 class="c-contact-info__heading"><i class="fa-solid fa-images me-2" aria-hidden="true"></i>Ediciones anteriores</h2>
+            <div class="c-gallery">
+              <a class="glightbox c-gallery__item" data-gallery="ediciones" data-title="Lecturas públicas" href="assets/images/lectura.jpg">
+                <img class="c-gallery__image" src="assets/images/lectura.jpg" alt="Lecturas públicas de la edición anterior">
+              </a>
+              <a class="glightbox c-gallery__item" data-gallery="ediciones" data-title="Mesa redonda inaugural" href="assets/images/articulo1.jpg">
+                <img class="c-gallery__image" src="assets/images/articulo1.jpg" alt="Mesa redonda inaugural">
+              </a>
+              <a class="glightbox c-gallery__item" data-gallery="ediciones" data-title="Taller de escritura" href="assets/images/articulo2.jpg">
+                <img class="c-gallery__image" src="assets/images/articulo2.jpg" alt="Taller de escritura creativa">
+              </a>
+              <a class="glightbox c-gallery__item" data-gallery="ediciones" data-title="Entrega de premios del concurso" href="assets/images/concurso.jpg">
+                <img class="c-gallery__image" src="assets/images/concurso.jpg" alt="Entrega de premios del concurso">
+              </a>
+            </div>
+          </div>
+        </aside>
+
+        <section class="card c-contact-form" aria-labelledby="form-title">
+          <div class="card-body c-contact-form__body">
+            <h2 class="visually-hidden" id="form-title">Formulario de contacto</h2>
+            <form name="contacto-jornadas" method="POST" data-netlify="true">
+              <input name="form-name" type="hidden" value="contacto-jornadas">
+
+              <label class="visually-hidden" for="nombre">Nombre completo</label>
+              <input class="form-control c-contact-form__field" id="nombre" name="nombre" type="text" placeholder="Nombre completo" autocomplete="name" required>
+
+              <label class="visually-hidden" for="email">Correo electrónico</label>
+              <input class="form-control c-contact-form__field" id="email" name="email" type="email" placeholder="Correo electrónico" autocomplete="email" required>
+
+              <label class="visually-hidden" for="tipo">Tipo de consulta</label>
+              <select class="form-select c-contact-form__field" id="tipo" name="tipo" required>
+                <option value="" selected disabled>Tipo de consulta</option>
+                <option>Información general</option>
+                <option>Inscripción taller</option>
+                <option>Inscripción concurso</option>
+                <option>Propuesta de ponencia</option>
+                <option>Otro</option>
+              </select>
+
+              <label class="visually-hidden" for="mensaje">Mensaje</label>
+              <textarea class="form-control c-contact-form__field" id="mensaje" name="mensaje" rows="6" placeholder="Mensaje" required></textarea>
+
+              <button class="btn btn-secondary btn-lg c-contact-form__submit" type="submit"><i class="fa-solid fa-paper-plane me-2" aria-hidden="true"></i>Enviar mensaje</button>
+            </form>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <include src="./views/footer.html"></include>
+  <script type="module" src="assets/scripts/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+// Paleta base (tinta, terracota y papel)
+$ink: #1b2a4a;
+$terracotta: #b9492f;
+$paper: #f6f1e7;
+$paper-dark: #ece4d4;
+$white: #fff;
+
+// Colores del tema de Bootstrap
+$primary: $ink;
+$secondary: $terracotta;
+$success: #2e7d32;
+$info: #0288d1;
+$light: $paper;
+$dark: #121a2e;
+
+// Cuerpo y enlaces
+$body-bg: $paper;
+$body-color: $ink;
+$link-color: $terracotta;
+$link-hover-color: $ink;
+
+// Tipografía
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+$font-family-serif: "Merriweather", georgia, "Times New Roman", serif;
+$font-family-base: $font-family-sans-serif;
+$font-size-base: 1rem;
+$line-height-base: 1.6;
+$headings-font-family: $font-family-serif;
+$headings-font-weight: 700;
+$headings-color: $ink;
+
+// Formas
+$border-radius: 0.5rem;
+$border-radius-lg: 0.75rem;
+
+// Botones
+$btn-padding-y: 0.75rem;
+$btn-padding-x: 1.5rem;
+$btn-font-weight: 500;
+
+// Formularios
+$input-bg: $white;
+$input-border-color: $ink;
+$input-padding-y: 0.75rem;
+$input-padding-x: 1rem;
+$input-focus-border-color: $terracotta;
+$input-placeholder-color: rgba($ink, 0.7);
+
+// Tarjetas
+$card-border-width: 0;
+$card-border-radius: $border-radius-lg;
+$card-bg: $white;
+
+// Barra de navegación
+$navbar-padding-y: 1.25rem;
+$navbar-brand-font-size: 1.75rem;
+$navbar-light-color: $ink;
+$navbar-light-hover-color: $terracotta;
+$navbar-light-active-color: $terracotta;
+$nav-link-font-weight: 500;
+
+// Breakpoint propio usado en los parciales
+$mq-min-width: 768px;

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jornadas y Concurso Literario</title>
+  <link rel="stylesheet" href="assets/styles/main.scss">
+</head>
+<body>
+  <include src="./views/header.html"></include>
+
+  <main class="py-4 py-lg-5">
+    <div class="container">
+
+      <section class="c-poster" aria-labelledby="poster-title">
+        <div class="c-poster__block c-poster__block--frame" aria-hidden="true"></div>
+        <div class="c-poster__block c-poster__block--accent-top" aria-hidden="true"></div>
+        <div class="c-poster__block c-poster__block--side" aria-hidden="true"></div>
+        <div class="c-poster__block c-poster__block--accent-side" aria-hidden="true"></div>
+        <div class="c-poster__block c-poster__block--accent-bottom" aria-hidden="true"></div>
+
+        <div class="c-poster__title">
+          <h1 class="c-poster__heading" id="poster-title">Jornadas Literarias</h1>
+          <div class="c-poster__year-row">
+            <span class="c-poster__year">2026</span>
+            <p class="c-poster__subtitle">Concurso de Relato y Poesía</p>
+          </div>
+        </div>
+
+        <div class="c-poster__media">
+          <div class="carousel slide carousel-fade c-poster__carousel" id="posterCarousel" data-bs-ride="carousel">
+            <div class="carousel-inner c-poster__slides">
+              <div class="carousel-item active c-poster__slide">
+                <img class="d-block c-poster__image" src="assets/images/lectura.jpg" alt="Libro abierto sobre una mesa de lectura">
+              </div>
+              <div class="carousel-item c-poster__slide">
+                <img class="d-block c-poster__image" src="assets/images/concurso.jpg" alt="Participantes en un taller de escritura">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="c-poster__date">
+          <i class="fa-solid fa-calendar-days" aria-hidden="true"></i>
+          12–15 nov
+          <small class="c-poster__place">Barcelona</small>
+        </p>
+
+        <p class="c-poster__talks">Charlas<br>y talleres</p>
+
+        <div class="c-poster__cta">
+          <button class="btn btn-secondary btn-lg" data-bs-toggle="modal" data-bs-target="#inscripcionModal" type="button">
+            Participar <i class="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i>
+          </button>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <div class="modal fade" id="inscripcionModal" aria-labelledby="inscripcionModalLabel" aria-hidden="true" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h2 class="modal-title h5" id="inscripcionModalLabel">Inscripción al Concurso</h2>
+          <button class="btn-close btn-close-white" data-bs-dismiss="modal" type="button" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p><i class="fa-solid fa-calendar-days me-2" aria-hidden="true"></i> Del 12 al 15 de noviembre de 2026</p>
+          <p><i class="fa-solid fa-location-dot me-2" aria-hidden="true"></i> Centro Cultural Central, Barcelona</p>
+          <p class="mb-0">Envía tu relato o poemario a través del formulario de contacto para participar en el concurso.</p>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-outline-primary" data-bs-dismiss="modal" type="button">Cerrar</button>
+          <a class="btn btn-secondary" href="contacto.html">Ir al formulario</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <include src="./views/footer.html"></include>
+  <script type="module" src="assets/scripts/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+// Noticia
+@layer pages {
+  .c-article {
+    max-width: rem(680px);
+    padding-inline: rem(16px);
+    margin-inline: auto;
+    container: article-body / inline-size;
+
+    // Titulares
+    :is(.c-article__title, .c-article__subheading) {
+      font-family: $font-family-serif;
+      letter-spacing: -0.01em;
+    }
+
+    // Interlineado del texto (sin añadir especificidad)
+    :where(.c-article__lead, .c-article__text, .c-article__item) {
+      line-height: 1.75;
+    }
+
+    &__header {
+      margin-bottom: rem(32px);
+    }
+
+    &__eyebrow {
+      @include eyebrow;
+
+      color: $terracotta;
+    }
+
+    &__title {
+      margin-bottom: rem(16px);
+      font-size: clamp(2rem, 7cqi, 2.75rem);
+      line-height: 1.2;
+      color: $ink;
+    }
+
+    &__standfirst {
+      margin: 0;
+      font-family: $font-family-serif;
+      font-size: rem(18px);
+      color: rgba($ink, 0.85);
+    }
+
+    &__lead {
+      font-size: rem(19px);
+    }
+
+    &__subheading {
+      margin-top: rem(40px);
+      font-size: rem(24px);
+      color: $terracotta;
+    }
+
+    // Figuras
+    &__figure {
+      margin-block: rem(32px);
+    }
+
+    &__image {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border-radius: $border-radius;
+    }
+
+    &__caption {
+      font-size: rem(14px);
+      color: rgba($ink, 0.75);
+    }
+
+    // Separación solo si la figura tiene pie de foto
+    &__figure:has(.c-article__caption) .c-article__image {
+      margin-bottom: rem(10px);
+    }
+
+    // Cita destacada
+    &__quote {
+      padding: rem(20px) rem(28px);
+      margin-block: rem(36px);
+      background-color: paper-tint($terracotta, 10%);
+      border-left: 5px solid $terracotta;
+      border-radius: 0 $border-radius $border-radius 0;
+    }
+
+    &__quote-text {
+      margin-bottom: rem(8px);
+      font-family: $font-family-serif;
+      font-size: rem(22px);
+      line-height: 1.4;
+      color: $terracotta;
+    }
+
+    &__quote-author {
+      font-size: rem(14px);
+      color: rgba($ink, 0.75);
+    }
+
+    // Lista
+    &__list {
+      padding-left: 0;
+      list-style: none;
+    }
+
+    &__item {
+      position: relative;
+      padding-left: rem(24px);
+      margin-bottom: rem(6px);
+
+      &::before {
+        position: absolute;
+        top: 0.7em;
+        left: 0;
+        width: rem(8px);
+        height: rem(8px);
+        content: "";
+        background-color: $terracotta;
+        border-radius: 50%;
+      }
+    }
+
+    // Párrafo justo antes de la lista
+    &__text:has(+ .c-article__list) {
+      margin-bottom: rem(8px);
+    }
+  }
+
+  // Cita más grande en artículos anchos
+  @container article-body (min-width: 36rem) {
+    .c-article__quote-text {
+      font-size: rem(26px);
+    }
+
+    .c-article__quote {
+      padding: rem(28px) rem(36px);
+    }
+  }
+}

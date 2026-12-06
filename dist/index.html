@@ -1,0 +1,101 @@
+<!DOCTYPE html><html lang=es><link rel=stylesheet href=Proyecto%20V2.c8cbbbb4.css><meta charset=UTF-8><meta name=viewport content="width=device-width, initial-scale=1.0"><title>Jornadas y Concurso Literario</title><link rel=stylesheet href=Proyecto%20V2.fb62a65f.css><body>
+  <header class=c-site-header>
+  <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
+    <div class=container>
+      <a class="c-site-header__brand navbar-brand" href=index.html>Jornadas y Concurso Literario</a>
+      <button class=navbar-toggler data-bs-toggle=collapse data-bs-target=#navMenu type=button aria-controls=navMenu aria-expanded=false aria-label="Abrir menú">
+        <span class=navbar-toggler-icon></span>
+      </button>
+      <div class="collapse navbar-collapse" id=navMenu>
+        <ul class="gap-lg-2 ms-auto navbar-nav">
+          <li class=nav-item><a class="c-site-header__link nav-link" href=index.html>Inicio</a></li>
+          <li class=nav-item><a class="c-site-header__link nav-link" href=ponentes.html>Ponentes</a></li>
+          <li class=nav-item><a class="c-site-header__link nav-link" href=noticia.html>Noticias</a></li>
+          <li class=nav-item><a class="c-site-header__link nav-link" href=contacto.html>Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+
+  <main class="py-4 py-lg-5">
+    <div class=container>
+
+      <section class=c-poster aria-labelledby=poster-title>
+        <div class="c-poster__block c-poster__block--frame" aria-hidden=true></div>
+        <div class="c-poster__block c-poster__block--accent-top" aria-hidden=true></div>
+        <div class="c-poster__block c-poster__block--side" aria-hidden=true></div>
+        <div class="c-poster__block c-poster__block--accent-side" aria-hidden=true></div>
+        <div class="c-poster__block c-poster__block--accent-bottom" aria-hidden=true></div>
+
+        <div class=c-poster__title>
+          <h1 class=c-poster__heading id=poster-title>Jornadas Literarias</h1>
+          <div class=c-poster__year-row>
+            <span class=c-poster__year>2026</span>
+            <p class=c-poster__subtitle>Concurso de Relato y Poesía</p>
+          </div>
+        </div>
+
+        <div class=c-poster__media>
+          <div class="c-poster__carousel carousel carousel-fade slide" id=posterCarousel data-bs-ride=carousel>
+            <div class="c-poster__slides carousel-inner">
+              <div class="active c-poster__slide carousel-item">
+                <img class="c-poster__image d-block" src=assets/images/lectura.jpg alt="Libro abierto sobre una mesa de lectura">
+              </div>
+              <div class="c-poster__slide carousel-item">
+                <img class="c-poster__image d-block" src=assets/images/concurso.jpg alt="Participantes en un taller de escritura">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class=c-poster__date>
+          <i class="fa-calendar-days fa-solid" aria-hidden=true></i>
+          12–15 nov
+          <small class=c-poster__place>Barcelona</small>
+        </p>
+
+        <p class=c-poster__talks>Charlas<br>y talleres</p>
+
+        <div class=c-poster__cta>
+          <button class="btn btn-lg btn-secondary" data-bs-toggle=modal data-bs-target=#inscripcionModal type=button>
+            Participar <i class="fa-arrow-right fa-solid ms-1" aria-hidden=true></i>
+          </button>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <div class="fade modal" id=inscripcionModal aria-labelledby=inscripcionModalLabel aria-hidden=true tabindex=-1>
+    <div class="modal-dialog modal-dialog-centered">
+      <div class=modal-content>
+        <div class="bg-primary modal-header text-white">
+          <h2 class="h5 modal-title" id=inscripcionModalLabel>Inscripción al Concurso</h2>
+          <button class="btn-close btn-close-white" data-bs-dismiss=modal type=button aria-label=Cerrar></button>
+        </div>
+        <div class=modal-body>
+          <p><i class="fa-calendar-days fa-solid me-2" aria-hidden=true></i> Del 12 al 15 de noviembre de 2026</p>
+          <p><i class="fa-location-dot fa-solid me-2" aria-hidden=true></i> Centro Cultural Central, Barcelona</p>
+          <p class=mb-0>Envía tu relato o poemario a través del formulario de contacto para participar en el concurso.</p>
+        </div>
+        <div class=modal-footer>
+          <button class="btn btn-outline-primary" data-bs-dismiss=modal type=button>Cerrar</button>
+          <a class="btn btn-secondary" href=contacto.html>Ir al formulario</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="c-site-footer mt-auto">
+  <div class=container>
+       <p class=c-site-footer__legal>
+      © I Jornadas y Concurso Literario · PEC 2 Herramientas HTML y CSS II (UOC)
+    </p>
+  </div>
+</footer>
+
+  <script type=module src=Proyecto%20V2.23778d5f.js></script>
+
+

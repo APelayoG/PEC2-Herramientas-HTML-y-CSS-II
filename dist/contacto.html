@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang=es><link rel=stylesheet href=Proyecto%20V2.c8cbbbb4.css><meta charset=UTF-8><meta name=viewport content="width=device-width, initial-scale=1.0"><title>Contacto e inscripciones · Jornadas y Concurso Literario</title><link rel=stylesheet href=Proyecto%20V2.fb62a65f.css><body>
+  <header class=c-site-header>
+  <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
+    <div class=container>
+      <a class="c-site-header__brand navbar-brand" href=index.html>Jornadas y Concurso Literario</a>
+      <button class=navbar-toggler data-bs-toggle=collapse data-bs-target=#navMenu type=button aria-controls=navMenu aria-expanded=false aria-label="Abrir menú">
+        <span class=navbar-toggler-icon></span>
+      </button>
+      <div class="collapse navbar-collapse" id=navMenu>
+        <ul class="gap-lg-2 ms-auto navbar-nav">
+          <li class=nav-item><a class="c-site-header__link nav-link" href=index.html>Inicio</a></li>
+          <li class=nav-item><a class="c-site-header__link nav-link" href=ponentes.html>Ponentes</a></li>
+          <li class=nav-item><a class="c-site-header__link nav-link" href=noticia.html>Noticias</a></li>
+          <li class=nav-item><a class="c-site-header__link nav-link" href=contacto.html>Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+
+  <main class=c-contact>
+    <div class=container>
+      <header class=c-contact__intro>
+        <p class=c-contact__eyebrow>Contacto e inscripciones</p>
+        <h1 class=c-contact__title>¿Hablamos? Participa en Jornadas y Concurso Literario</h1>
+      </header>
+
+      <div class=c-contact__layout>
+        <aside class="c-contact-info card" aria-label="Datos de contacto">
+          <div class="c-contact-info__body card-body">
+            <dl class=c-contact-info__list>
+              <dt class=c-contact-info__term><i class="fa-location-dot fa-solid me-2" aria-hidden=true></i>Dirección:</dt>
+              <dd class=c-contact-info__detail>Centro Cultural Central, Barcelona</dd>
+              <dt class=c-contact-info__term><i class="fa-envelope fa-solid me-2" aria-hidden=true></i>Correo electrónico:</dt>
+              <dd class=c-contact-info__detail><a class=c-contact-info__link href=mailto:hola@letras2026.es>hola@letras2026.es</a></dd>
+              <dt class=c-contact-info__term><i class="fa-clock fa-solid me-2" aria-hidden=true></i>Horario:</dt>
+              <dd class=c-contact-info__detail>Lunes a viernes: 10:00 – 18:00</dd>
+            </dl>
+
+            <hr class=c-contact-info__divider>
+
+            <h2 class=c-contact-info__heading><i class="fa-images fa-solid me-2" aria-hidden=true></i>Ediciones anteriores</h2>
+            <div class=c-gallery>
+              <a class="c-gallery__item glightbox" data-gallery=ediciones data-title="Lecturas públicas" href=28392e32061e9565>
+                <img class=c-gallery__image src=assets/images/lectura.jpg alt="Lecturas públicas de la edición anterior">
+              </a>
+              <a class="c-gallery__item glightbox" data-gallery=ediciones data-title="Mesa redonda inaugural" href=9cb4553221de6a40>
+                <img class=c-gallery__image src=assets/images/articulo1.jpg alt="Mesa redonda inaugural">
+              </a>
+              <a class="c-gallery__item glightbox" data-gallery=ediciones data-title="Taller de escritura" href=10630c3adf588864>
+                <img class=c-gallery__image src=assets/images/articulo2.jpg alt="Taller de escritura creativa">
+              </a>
+              <a class="c-gallery__item glightbox" data-gallery=ediciones data-title="Entrega de premios del concurso" href=bc72e41e2d5eda18>
+                <img class=c-gallery__image src=assets/images/concurso.jpg alt="Entrega de premios del concurso">
+              </a>
+            </div>
+          </div>
+        </aside>
+
+        <section class="c-contact-form card" aria-labelledby=form-title>
+          <div class="c-contact-form__body card-body">
+            <h2 class=visually-hidden id=form-title>Formulario de contacto</h2>
+            <form name=contacto-jornadas method=post data-netlify=true>
+              <input name=form-name type=hidden value=contacto-jornadas>
+
+              <label class=visually-hidden for=nombre>Nombre completo</label>
+              <input class="c-contact-form__field form-control" id=nombre name=nombre placeholder="Nombre completo" autocomplete=name required>
+
+              <label class=visually-hidden for=email>Correo electrónico</label>
+              <input class="c-contact-form__field form-control" id=email name=email type=email placeholder="Correo electrónico" autocomplete=email required>
+
+              <label class=visually-hidden for=tipo>Tipo de consulta</label>
+              <select class="c-contact-form__field form-select" id=tipo name=tipo required>
+                <option value selected disabled>Tipo de consulta</option>
+                <option>Información general</option>
+                <option>Inscripción taller</option>
+                <option>Inscripción concurso</option>
+                <option>Propuesta de ponencia</option>
+                <option>Otro</option>
+              </select>
+
+              <label class=visually-hidden for=mensaje>Mensaje</label>
+              <textarea class="c-contact-form__field form-control" id=mensaje name=mensaje rows=6 placeholder=Mensaje required></textarea>
+
+              <button class="btn btn-lg btn-secondary c-contact-form__submit"><i class="fa-paper-plane fa-solid me-2" aria-hidden=true></i>Enviar mensaje</button>
+            </form>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="c-site-footer mt-auto">
+  <div class=container>
+       <p class=c-site-footer__legal>
+      © I Jornadas y Concurso Literario · PEC 2 Herramientas HTML y CSS II (UOC)
+    </p>
+  </div>
+</footer>
+
+  <script type=module src=Proyecto%20V2.23778d5f.js></script>
+
+
